@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Public copy of the in-app privacy policy (src/ui/Legal.tsx). Keep both in step. -->
+<!-- The app shows this same file as its in-app privacy policy (src/ui/Legal.tsx), so there is only one text to change. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -13,26 +13,56 @@ h1 { font-size: 1.6rem; line-height: 1.25; } h2 { font-size: 1.15rem; margin-top
 </head>
 <body>
 <h1>Privacy policy for Paycheck &amp; Leak Reset</h1>
-<p>Paycheck &amp; Leak Reset is made by QuietStack Studio. Effective 23 December 2026</p>
+<p>Paycheck &amp; Leak Reset is made by QuietStack Studio. Effective 24 December 2026</p>
+
 <h2>The short version</h2>
-<p>Paycheck &amp; Leak Reset does not collect, send, sell or share your data. The Android app has no internet permission, so it cannot send anything. The web and Windows versions download only the app itself, and then work without the internet; nothing you enter is sent. Reminders, if you turn them on, are made by your phone from what is stored in the app.</p>
+<p>Your budget data stays on your devices and, if you use sync, in a hidden app folder of your own Google Drive. The developer never receives it, and it is never sold or used for ads. To make sign-in, the subscription and ads work, a few things do leave the app, as listed below: Google’s id number for your account and your subscription status go to the subscription check, purchases go through Google Play, and the free Android version shows ads from Google AdMob.</p>
+
 <h2>What stays on your device</h2>
 <p>The app stores the subscriptions it finds, your decisions about them, and what you enter: account names, institutions, balances, pay, bills, transfers, savings goals, spending limits, categories, what you add to your net worth, how each balance you entered compared with the plan, and settings. For subscriptions you cancel, it also keeps the date, and any later charges it finds in statements you import. From pay stubs you choose, it keeps only your pay rates, usual hours and how much is taken out, not the stub itself or the name, employer or account numbers on it. This is kept in the app’s private storage on your device, together with safety copies from the last days you used the app. In the web and Windows versions, that is the browser’s storage for the app’s site on this computer. Clearing the browser’s data for that site deletes it.</p>
 <p>If you add the home screen widget, it shows an account name, what is free to spend and the balance to anyone who can see your home screen. If you turn on app lock, your phone does the check. The app only learns whether it was passed.</p>
 <p>Statement files are read in memory on the device. The app keeps the repeating charges you add and, if you tick them, your balance, paycheck schedule and typical weekly spending. If you leave “Keep past transactions” ticked, it also keeps the date, name and amount of each transaction from the last 12 months, so you can look them up. You can delete them under Transactions &gt; Past. It does not keep the file.</p>
+
+<h2>Signing in with Google</h2>
+<p>Signing in is optional on Android and needed for the web and Windows versions. When you sign in, Google gives the app your email address and access to one hidden app folder in your Google Drive. The app cannot see any other file in your Drive. Your email address is kept only on your device, to show which account is signed in.</p>
+
+<h2>Sync through your own Google Drive</h2>
+<p>During the free trial and with a subscription, the app keeps a copy of your saved data (everything listed under “What stays on your device”, except settings of that device and safety copies) in the hidden app folder of your Google Drive, and reads it on your other devices. The copy goes directly between your device and Google, over an encrypted connection. It is stored in your Google account under Google’s privacy policy and is not shared with the developer. When sync stops, the copy in Drive stays until you delete it.</p>
+
+<h2>The subscription check</h2>
+<p>The web and Windows versions cannot ask Google Play whether you subscribed, so a small service run by the developer on Cloudflare does it for them. When a signed-in device opens, it sends that service a short-lived Google sign-in token, the day the app was first used on that device, and, from Android, the Google Play purchase token of your subscription. The service asks Google who the token belongs to and asks Google Play whether the purchase is paid. It keeps only:</p>
+<ul>
+<li>Google’s id number for your account (not your name or email address),</li>
+<li>the day your account was first used, for the 7-day free trial,</li>
+<li>your purchase token and the date your paid period ends.</li>
+</ul>
+<p>It never receives your budget data. Cloudflare, which runs the service, processes these requests under its own privacy policy.</p>
+
+<h2>Purchases through Google Play</h2>
+<p>The subscription is sold through Google Play. Google handles the payment and your payment details, under Google’s privacy policy. The app and the developer never see your card or bank details. Google Play tells the app whether you have an active subscription.</p>
+
+<h2>Ads in the free Android version</h2>
+<p>After the free trial, the Android app is free with a banner ad at the bottom, unless you subscribe. The ads come from Google AdMob. While ads show, AdMob collects information from your phone, such as the advertising ID, the device type, an approximate location from the IP address, and how ads are seen and tapped, to show and measure ads and to prevent fraud. Where the law requires it, for example in the European Economic Area and the United Kingdom, Google’s consent form asks you first, and you can change your answer at any time in Settings &gt; Plan and sync &gt; Ad privacy choices. You can also reset or delete your advertising ID in your phone’s settings. The ad code does not start during the free trial, with a subscription, or in the web and Windows versions, which show no ads. AdMob never receives your budget data. See how Google uses data from apps: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
 <h2>What the app never does</h2>
 <ul>
-<li>Ask for bank logins, account or card numbers, or a sign-up</li>
-<li>Use ads, analytics, crash reporting or tracking</li>
+<li>Ask for bank logins, account or card numbers</li>
+<li>Send your budget data to the developer, or sell or share it</li>
+<li>Use analytics or crash reporting</li>
 <li>Ask for access to your location, contacts, messages or calls</li>
 </ul>
-<h2>When data leaves the app</h2>
+
+<h2>When else data leaves the app</h2>
 <p>Only when you choose to: saving a backup, export or calendar file to a place you pick, turning on automatic backup to a file you pick, or copying a message. Those files are not encrypted, except backups once you set a backup password. The password is not stored, only a key made from it. The place you save files has its own privacy rules. If you add a calendar file to an online calendar, that service can see the names in it, and the amounts if you chose to include them.</p>
 <p>Educational links open in your browser. The websites you visit have their own privacy policies. The app does not pass them any of your data.</p>
+
 <h2>Keeping and deleting data</h2>
-<p>Data stays until you delete it with Settings &gt; Delete all data on this device, clear the app’s storage in Android settings, or uninstall the app. Android cloud backup is turned off, so uninstalling removes the data unless you saved a backup file.</p>
+<p>Data on a device stays until you delete it with Settings &gt; Delete all data on this device, clear the app’s storage in Android settings, or uninstall the app. Android cloud backup is turned off. Sync uses only your own Google Drive.</p>
+<p>To delete your account, choose Settings &gt; Plan and sync &gt; Delete my account. That removes the copy in your Google Drive and everything the subscription check keeps, at once. More ways are on the account deletion page: <a href="https://quietstackapp-web.github.io/verbose-telegram/delete-account.html">quietstackapp-web.github.io/verbose-telegram/delete-account.html</a>. The subscription check removes its record by itself 2 years after your account was last used. Deleting your account does not cancel a subscription: cancel it in Google Play.</p>
+
 <h2>Children</h2>
-<p>The app is not aimed at children and does not knowingly collect data from anyone.</p>
+<p>The app is not aimed at children under 13 and does not knowingly collect data from them.</p>
+
 <h2>Changes and contact</h2>
 <p>Changes to this policy come with an app update and a new date above. For questions, email <a href="mailto:quietstack.app@gmail.com">quietstack.app@gmail.com</a>.</p>
 </body>
